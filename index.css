@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+  padding: 30px;
+}
+
+/* main container */
+.data {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* each article card */
+.data > div {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* hover effect */
+.data > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* title */
+.data h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #60a5fa;
+}
+
+/* text */
+.data p {
+  margin: 5px 0;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+/* author highlight */
+.data p:nth-child(2) {
+  font-weight: bold;
+  color: #fbbf24;
+}
